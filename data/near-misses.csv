@@ -1,0 +1,22 @@
+scholarship_id,scholarship_name,university_institution,country,region,failed_criterion,failed_criterion_quote,failed_criterion_url,what_would_need_to_change,total_pass,total_fail,c1_result,c2_result,c3_result,c4_result,c5_result,c6_result,c7_result,c8_result,c9_result,c10_result,notes,date_evaluated
+# This file will be populated after research verification
+# Each row represents a scholarship that failed EXACTLY ONE criterion (C1-C10)
+# 
+# Column Definitions:
+# - scholarship_id: Unique identifier from longlist
+# - scholarship_name: Official name of scholarship
+# - university_institution: University or institution offering the scholarship
+# - country: Country where scholarship is based
+# - region: UAE or Asia
+# - failed_criterion: Which single criterion failed (e.g., C8)
+# - failed_criterion_quote: Exact quote from official source showing why it failed
+# - failed_criterion_url: URL of the official page with the failing information
+# - what_would_need_to_change: Description of what would need to change for this to pass
+# - total_pass: Should be 9 for all entries
+# - total_fail: Should be 1 for all entries
+# - c1_result through c10_result: PASS or FAIL for each criterion
+# - notes: Any additional observations
+# - date_evaluated: Date when scholarship was evaluated (YYYY-MM-DD)
+#
+# Example Near-Miss Entry:
+# SGP-001,NUS Global Merit Scholarship,National University of Singapore,Singapore,Asia,C8,"SAT or ACT scores are required for admission",https://example.url,SAT requirement would need to be removed or waived,9,1,PASS,PASS,PASS,PASS,PASS,PASS,PASS,FAIL,PASS,PASS,Excellent scholarship but SAT required,2025-12-26

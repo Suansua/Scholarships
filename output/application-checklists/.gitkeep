@@ -1,0 +1,35 @@
+# Application Checklists Directory
+
+This directory contains individual application checklists for each shortlisted scholarship.
+
+## Naming Convention
+
+Files should be named: `[scholarship_id]-[university]-checklist.md`
+
+Examples:
+- `UAE-001-nyuad-checklist.md`
+- `KOR-002-kaist-checklist.md`
+- `SGP-001-nus-checklist.md`
+
+## Template
+
+Use `/templates/application-checklist-template.md` as the base template for each checklist.
+
+## Contents
+
+Each checklist file will contain:
+- Timeline milestones with target dates
+- Account setup instructions
+- Required documents checklist
+- Application form sections tracker
+- Pre-submission checklist
+- Post-submission actions
+- Contact information
+
+## Status Tracking
+
+Each checklist should be updated as progress is made:
+- [ ] NOT STARTED - Checklist created but no action taken
+- [ ] IN PROGRESS - Application work has begun
+- [ ] SUBMITTED - Application submitted
+- [ ] CONFIRMED - Confirmation received

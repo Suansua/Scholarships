@@ -1,0 +1,29 @@
+scholarship_id,scholarship_name,university_institution,country,region,target_intake,eligible_majors_evidence,ee_explicit,funding_tuition_url,funding_accommodation_url,funding_stipend_url,nationality_evidence_url,deadline_date,deadline_url,sat_not_required_url,english_waiver_url,application_portal_url,admin_evidence_url,c1_pass,c2_pass,c3_pass,c4_pass,c5_pass,c6_pass,c7_pass,c8_pass,c9_pass,c10_pass,total_pass,outcome,quality_check_date,quality_check_result,notes
+# This file will be populated after research verification
+# Each row represents a scholarship that has passed ALL 10 criteria (C1-C10)
+# 
+# Column Definitions:
+# - scholarship_id: Unique identifier from longlist
+# - scholarship_name: Official name of scholarship
+# - university_institution: University or institution offering the scholarship
+# - country: Country where scholarship is based
+# - region: UAE or Asia
+# - target_intake: Confirmed intake term/year (must be 2026)
+# - eligible_majors_evidence: URL showing eligible fields/majors
+# - ee_explicit: YES if Electrical Engineering explicitly listed
+# - funding_tuition_url: URL showing tuition coverage
+# - funding_accommodation_url: URL showing accommodation coverage
+# - funding_stipend_url: URL showing stipend/living allowance
+# - nationality_evidence_url: URL showing Zimbabwe/international eligibility
+# - deadline_date: Specific deadline date (YYYY-MM-DD format)
+# - deadline_url: URL showing deadline
+# - sat_not_required_url: URL showing SAT not required
+# - english_waiver_url: URL showing IELTS/TOEFL not required or waiver route
+# - application_portal_url: Direct application portal URL
+# - admin_evidence_url: URL showing university administration (not embassy)
+# - c1_pass through c10_pass: PASS for each criterion
+# - total_pass: Should be 10 for all entries
+# - outcome: SHORTLIST for all entries
+# - quality_check_date: Date of final quality verification
+# - quality_check_result: APPROVED after quality pass
+# - notes: Any additional notes

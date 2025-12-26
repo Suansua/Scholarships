@@ -1,0 +1,23 @@
+scholarship_id,scholarship_name,university_institution,country,region,lead_source,date_added,initial_notes,status,priority
+UAE-001,NYU Abu Dhabi Financial Aid,NYU Abu Dhabi,UAE,UAE,University website,2025-12-26,Known for generous need-based aid; need to verify SAT and English requirements,PENDING_VERIFICATION,HIGH
+UAE-002,Khalifa University Scholarship,Khalifa University,UAE,UAE,University website,2025-12-26,STEM focused; need to verify international eligibility and full funding,PENDING_VERIFICATION,HIGH
+UAE-003,AUS Merit Scholarship,American University of Sharjah,UAE,UAE,University website,2025-12-26,American system likely requires SAT; verify full funding,PENDING_VERIFICATION,MEDIUM
+UAE-004,University of Sharjah Scholarship,University of Sharjah,UAE,UAE,University website,2025-12-26,Need to verify international student eligibility,PENDING_VERIFICATION,MEDIUM
+UAE-005,UAEU Scholarship,UAE University,UAE,UAE,University website,2025-12-26,National university; verify international availability,PENDING_VERIFICATION,MEDIUM
+CHN-001,CSC Bilateral Program,China Scholarship Council,China,Asia,Campus China,2025-12-26,LIKELY FAIL C10 - Embassy nomination typically required,PENDING_VERIFICATION,LOW
+CHN-002,Tsinghua University Scholarship,Tsinghua University,China,Asia,University website,2025-12-26,Need to verify direct application route and full funding,PENDING_VERIFICATION,MEDIUM
+CHN-003,Peking University Scholarship,Peking University,China,Asia,University website,2025-12-26,Need to verify direct application and undergrad programs,PENDING_VERIFICATION,MEDIUM
+CHN-004,Zhejiang University Scholarship,Zhejiang University,China,Asia,University website,2025-12-26,Need to verify English-taught programs and funding,PENDING_VERIFICATION,MEDIUM
+JPN-001,MEXT Undergraduate,Japanese Government,Japan,Asia,Study in Japan,2025-12-26,LIKELY FAIL C10 - Embassy track typical; check university track,PENDING_VERIFICATION,LOW
+JPN-002,UTokyo PEAK,University of Tokyo,Japan,Asia,University website,2025-12-26,English program; need to verify scholarship availability,PENDING_VERIFICATION,MEDIUM
+KOR-001,GKS/KGSP Undergraduate,Korean Government,South Korea,Asia,Study in Korea,2025-12-26,Embassy AND university tracks exist; verify university track is direct,PENDING_VERIFICATION,MEDIUM
+KOR-002,KAIST Scholarship,KAIST,South Korea,Asia,University website,2025-12-26,Direct university app; STEM focus; HIGH PRIORITY,PENDING_VERIFICATION,HIGH
+KOR-003,POSTECH Scholarship,POSTECH,South Korea,Asia,University website,2025-12-26,Science focused; verify full funding,PENDING_VERIFICATION,HIGH
+KOR-004,SNU Scholarship,Seoul National University,South Korea,Asia,University website,2025-12-26,Top university; verify direct scholarship availability,PENDING_VERIFICATION,MEDIUM
+SGP-001,NUS Scholarship,National University of Singapore,Singapore,Asia,University website,2025-12-26,SAT likely required; verify full funding package,PENDING_VERIFICATION,HIGH
+SGP-002,NTU Scholarship,Nanyang Technological University,Singapore,Asia,University website,2025-12-26,Strong engineering; SAT likely required,PENDING_VERIFICATION,HIGH
+MYS-001,Malaysian International Scholarship,Malaysian Government,Malaysia,Asia,MOHE website,2025-12-26,Need to verify undergraduate availability,PENDING_VERIFICATION,MEDIUM
+TWN-001,Taiwan Scholarship,Taiwan Government,Taiwan,Asia,MOE Taiwan,2025-12-26,Need to verify embassy requirement,PENDING_VERIFICATION,MEDIUM
+HKG-001,HKU Scholarship,University of Hong Kong,Hong Kong,Asia,University website,2025-12-26,SAT likely required; verify stipend,PENDING_VERIFICATION,HIGH
+HKG-002,HKUST Scholarship,HK University of Science and Technology,Hong Kong,Asia,University website,2025-12-26,Engineering focus; SAT likely required,PENDING_VERIFICATION,HIGH
+HKG-003,CUHK Scholarship,Chinese University of Hong Kong,Hong Kong,Asia,University website,2025-12-26,Need to verify full funding,PENDING_VERIFICATION,MEDIUM
